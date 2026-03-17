@@ -8,5 +8,5 @@ RN05 | Política de Reembolso | Se o condômino não cancelar o horário reserva
 RN06 | Aluguel de Vagas ou Armários | Será permitido a reserva de vagas ou armários mediante verificação de disponibilidade, cumprimento das normas de segurança: Pagamento e reserva antecipada. | Gestão de Reservas
 RN07 | Feedback dos Condôminos | No fim do período de aluguel dos serviços os condôminos deverão ter a oportunidade de fornecer Feedback dos serviços fornecidos. | Avaliação de Serviços
 RN08 | Escala de Reservas | A utilização das reservas só poderão ocorrer caso o serviço estiver disponível. | Gestão de Reservas
-RN09 | Grupos de Usuários | Todos os usuários devem ser unidos a grupos que contém o mesmo endereço para que não exista a possibilidade de utilização de serviços fornecidos por outros grupos. | Gestão de Serviços
+RN09 | Grupos de Usuários | Todos os usuários devem pertencer a um grupo específico relacionado ao condomínio que reside, limitando o acesso somente aos serviços disponíveis no seu condomínio, alguns condomínios podem oferecer armários e vagas, outros podem oferecer somente vagas, garantindo integridade do uso de serviço disponíveis. | Gestão de Serviços
 
