@@ -1,4 +1,3 @@
-<html><head></head><body>
 ID | Nome | Descrição | Categoria (Usabilidade)
 -- | -- | -- | --
 RN01 | Cadastro de Usuários | Nenhum usuário pode utilizar serviços do Condomínio sem estar identificado com um CPF válido e informações de contato. | Controle de Acesso
@@ -11,4 +10,3 @@ RN07 | Feedback dos Condôminos | No fim do período de aluguel dos serviços os
 RN08 | Escala de Reservas | A utilização das reservas só poderão ocorrer caso o serviço estiver disponível. | Gestão de Reservas
 RN09 | Grupos de Usuários | Todos os usuários devem ser unidos a grupos que contém o mesmo endereço para que não exista a possibilidade de utilização de serviços fornecidos por outros grupos. | Gestão de Serviços
 
-</body></html>
